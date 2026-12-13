@@ -120,6 +120,24 @@ Latest results (full output in `docs/`):
 
 ## Trade-offs and known limitations
 
+## My AI Usage
+
+> TODO: this section must be your own honest account. The text below states what is factually
+> true of how this project was produced; edit it so it matches what *you* actually did, and
+> add your own reflection. Be ready to discuss it in the interview.
+
+**Tools used:** Claude (Anthropic) in a chat interface.
+
+**How I used it:** *(edit to match reality)* Claude generated the Django backend, the pytest suite,
+the React/Tailwind frontend and the seed command, based on the assessment PDF. I ran the
+code locally, read through it, and ... *(describe what you reviewed, changed, debugged)*.
+
+**Reflection:** *(write your own: what AI made faster, what you had to verify or fix,
+what you would do differently)*
+
+Co-author trailers are on every commit that used AI output, and the complete unedited chat
+history is in `prompts/`.
+
 - Deleting an event also deletes its bookings (cascade). A production system would likely archive instead.
 - Admins may edit `seats_available` directly via PUT; use *add seats* for the safe, locked increase.
 - The JWT is kept in `localStorage` for simplicity; an httpOnly cookie is safer against XSS.
