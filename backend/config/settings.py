@@ -12,9 +12,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # --- Core ---------------------------------------------------------------
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "dev-only-insecure-key-change-me-0123456789abcdef")
-DEBUG = os.environ.get("DJANGO_DEBUG", "true").lower() == "true"
+DEBUG = os.environ.get("DJANGO_DEBUG", "false").lower() == "true"
 ALLOWED_HOSTS = [
-    host for host in os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",") if host
+    'localhost',
+    '127.0.0.1',
+    'event-ticket-booking-system-ashen.vercel.app',
+    '.vercel.app',
 ]
 
 INSTALLED_APPS = [
@@ -105,11 +108,9 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 # --- CORS ---------------------------------------------------------------
 # The Vite dev server proxies /api, but explicit CORS also allows direct calls.
 CORS_ALLOWED_ORIGINS = [
-    origin
-    for origin in os.environ.get(
-        "CORS_ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
-    ).split(",")
-    if origin
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'https://event-ticket-booking-system-ashen.vercel.app',
 ]
 
 # --- Django REST Framework ---------------------------------------------
