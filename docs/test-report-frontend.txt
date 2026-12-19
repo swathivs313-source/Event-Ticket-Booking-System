@@ -1,0 +1,18 @@
+
+ RUN  v5.1.2 /home/claude/event-ticket-booking/frontend
+
+ ✓ src/test/auth-pages.test.jsx (6 tests) 1164ms
+   ✓ RegisterPage (5)
+     ✓ blocks mismatched passwords without calling the API 486ms
+     ✓ registers then signs in with the email 316ms
+ ✓ src/test/components.test.jsx (5 tests) 176ms
+ ✓ src/test/format.test.js (10 tests) 15ms
+
+ Test Files  3 passed (3)
+      Tests  21 passed (21)
+   Start at  16:04:38
+   Duration  3.73s (environment 42%, tests 40%, setup 8%, import 6%, worker 3%, transform 2%)
+
+    Isolate  3 workers spawned · ~569ms startup each (spawn + environment, per file)
+             at least ~1.14s faster with isolate: false — reuses workers across files instead of one per file
+

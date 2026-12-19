@@ -1,0 +1,42 @@
+........................................................................ [ 58%]
+...................................................                      [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                                      Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------
+accounts/__init__.py                          0      0   100%
+accounts/admin.py                             4      0   100%
+accounts/apps.py                              4      0   100%
+accounts/models.py                           13      0   100%
+accounts/serializers.py                      67      2    97%   79-81
+accounts/urls.py                              4      0   100%
+accounts/views.py                            15      0   100%
+bookings/__init__.py                          0      0   100%
+bookings/admin.py                             6      0   100%
+bookings/apps.py                              4      0   100%
+bookings/models.py                           24      1    96%   31
+bookings/serializers.py                      15      0   100%
+bookings/services.py                         56      1    98%   49
+bookings/urls.py                              3      0   100%
+bookings/views.py                            21      0   100%
+config/__init__.py                            0      0   100%
+config/exceptions.py                         12      0   100%
+config/settings.py                           30      2    93%   21, 80
+config/urls.py                                3      0   100%
+events/__init__.py                            0      0   100%
+events/admin.py                               7      0   100%
+events/apps.py                                4      0   100%
+events/filters.py                            17      0   100%
+events/management/__init__.py                 0      0   100%
+events/management/commands/__init__.py        0      0   100%
+events/management/commands/seed_demo.py      22      0   100%
+events/models.py                             28      0   100%
+events/permissions.py                         9      0   100%
+events/serializers.py                        27      1    96%   27
+events/services.py                           14      0   100%
+events/urls.py                                3      0   100%
+events/views.py                              39      0   100%
+-----------------------------------------------------------------------
+TOTAL                                       451      7    98%
+123 passed in 33.41s
